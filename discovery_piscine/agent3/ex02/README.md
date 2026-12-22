@@ -80,5 +80,8 @@ Write an outreach email to the contact in this profile.
 - End the body with one clear call to action.
 ```
 
+
+Without the client data, the AI would write a generic email that could be sent to anyone, with placeholders instead of a real name and problem, or it might invent details to sound personal. It could not mention Sophie, the paper-based patient records or the Q3 audit, so the prospect would have little reason to reply.
+
 ### What I changed after the first run
 The first email invented product features ("secure, searchable hub", easy integration) and promised audit readiness. I told the AI that it knows nothing about the product and must not promise results.
