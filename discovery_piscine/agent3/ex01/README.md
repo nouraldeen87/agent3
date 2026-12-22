@@ -53,3 +53,6 @@ Would you be open to a 20-minute call to walk me through what the audit requires
 
 Kind regards,
 [Your name]
+
+
+The email written with the system prompt did not describe the company's 120 employees as Sophie's team, and it left a clear placeholder for our product, although the difference was small because the Step 2 request already said not to invent. The "do not invent" constraint matters in sales because one wrong detail shows the prospect that we did not really understand their company and can damage trust before the first call.
